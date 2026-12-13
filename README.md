@@ -16,16 +16,20 @@
 
 ---
 
-## 🎬 Demo
+## 📸 Screenshots
 
 <p align="center">
-  <a href="https://youtu.be/US2bHKA3ro0"><img src="https://img.youtube.com/vi/US2bHKA3ro0/maxresdefault.jpg" alt="FlashDeck video walkthrough on YouTube" width="760" /></a>
+  <img src="docs/screenshots/home.png" alt="FlashDeck home page" width="880" />
 </p>
 
-<p align="center">
-  <sub>Group 24's walkthrough of every module, recorded by the team.
-  <a href="https://youtu.be/US2bHKA3ro0">▶ Watch the full walkthrough on YouTube</a></sub>
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/my-decks.jpg" width="420"/><br/><sub>My Decks</sub></td>
+    <td align="center"><img src="docs/screenshots/manage-cards.jpg" width="420"/><br/><sub>Manage Cards</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>More screens from my module are in the My part section below, and the rest are in <a href="docs/screenshots">docs/screenshots</a>.</sub></p>
 
 ---
 
